@@ -1,0 +1,4 @@
+pyaudio
+fastapi
+uvicorn
+python-multipart
